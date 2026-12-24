@@ -36,7 +36,7 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html, body { overflow-x: clip; }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+html { scroll-behavior: smooth; scroll-padding-top: 2rem; -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--color-paper); color: var(--color-ink); font: 400 var(--text-body)/1.6 var(--font-body); }
 h1, h2, h3, p, ul, ol, dl, dd { margin: 0; padding: 0; }
 ul, ol { list-style: none; }
@@ -54,6 +54,7 @@ a:hover { text-decoration-thickness: 2px; }
 .skip:focus { transform: none; }
 
 .top { background: var(--color-blue); color: var(--color-on-blue); }
+.bar { position: sticky; top: 0; z-index: 1; background: var(--color-blue); color: var(--color-on-blue); box-shadow: 0 0 0 1px var(--color-blue); }
 .nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--spacing-1) var(--spacing-6); padding-block: var(--spacing-4); }
 .nav a { display: inline-flex; align-items: center; min-height: 2.75rem; text-decoration: none; }
 .nav a:hover { text-decoration: underline; }
@@ -125,6 +126,13 @@ details li { padding-bottom: var(--spacing-3); }
   .lead-work .first, .awards li:first-child { padding: var(--spacing-6); }
   .jobs > li, .steps li { grid-template-columns: minmax(0, 1fr); gap: var(--spacing-1); }
   .nav ul { gap: var(--spacing-4); }
+}
+/* Narrow phones: the name scrolls away and only the row of links stays, so the bar doesn't eat the screen */
+@media (max-width: 30rem) {
+  html { scroll-padding-top: 1rem; }
+  .bar { top: -3rem; }
+  .bar:has(.name:focus-visible) { top: 0; }
+  .nav { flex-direction: column; align-items: flex-start; padding-block: var(--spacing-1); gap: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
