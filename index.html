@@ -1,688 +1,182 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en-AU">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Tarun Patnala — Senior AI Engineer building Conversational & Agentic AI for the Commonwealth Bank of Australia. Based in Sydney.">
-    <meta name="theme-color" content="#07080f">
-
-    <link rel="icon" href="img/Logo.png" type="image/png">
-    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css">
-    <link rel="stylesheet" href="css/styles.css">
-
-    <title>Tarun Patnala · AI Engineer · Sydney</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tarun Patnala, Senior Software Engineer in Sydney</title>
+  <meta name="description" content="Tarun Patnala is a senior software engineer at Commonwealth Bank in Sydney, building generative AI for customer service.">
+  <meta name="theme-color" content="#0f3182">
+  <meta property="og:title" content="Tarun Patnala, Senior Software Engineer">
+  <meta property="og:description" content="I build assistants customers can talk to.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tarunpatnala.github.io/">
+  <link rel="icon" href="img/Logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
-
 <body>
-    <!--==================== AMBIENT FX ====================-->
-    <div class="ambient" aria-hidden="true"></div>
-    <div class="grain" aria-hidden="true"></div>
-    <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
-    <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+  <a class="skip" href="#work">Skip to my work</a>
 
-    <!--==================== STATUS BAR ====================-->
-    <div class="statusbar" role="status" aria-label="System status">
-        <span><i class="dot"></i> <strong>STATUS</strong> · ONLINE · OPEN TO INTERESTING WORK</span>
-        <span><strong>ZONE</strong> · SYDNEY, AU · <em id="clock">--:--</em> AEDT</span>
-        <span><strong>BUILD</strong> · v2026.05</span>
-    </div>
-
-    <!--==================== NAV ====================-->
-    <nav class="nav container" aria-label="Primary">
-        <a href="#top" class="nav__brand">
-            <span class="bracket">[</span> TARUN.PATNALA <span class="bracket">]</span>
-        </a>
-        <ul class="nav__links" id="nav-links">
-            <li><a href="#work">Work</a></li>
-            <li><a href="#loadout">Stack</a></li>
-            <li><a href="#campaign">Journey</a></li>
-            <li><a href="#trophies">Awards</a></li>
-            <li><a href="#contact">Contact</a></li>
+  <div class="top" id="top">
+    <header class="wrap nav">
+      <a class="name" href="#top">Tarun Patnala</a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#awards">Awards</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
-        <button class="nav__toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links">
-            <i class="uil uil-bars"></i> Menu
-        </button>
-        <a href="#contact" class="nav__cta">Press Start</a>
-    </nav>
-
-    <main id="top">
-        <!--==================== HERO ====================-->
-        <section class="hero">
-            <div class="container">
-                <div class="hero__grid">
-                    <div class="reveal-stagger">
-                        <span class="hero__tag"><i class="dot"></i> Senior Software Engineer · Commonwealth Bank · Sydney</span>
-                        <h1 class="hero__title">
-                            <span class="line">Building AI</span>
-                            <span class="line">with the team,</span>
-                            <span class="line">for <em>millions.</em></span>
-                        </h1>
-                        <p class="hero__lede">
-                            Senior Software Engineer at <strong>Commonwealth Bank of Australia</strong>, specialising in <strong>Agentic AI</strong> — particularly the build &amp; deployment of <strong>chat and voice agents</strong>. Part of a heavily customer-centric team that has migrated <strong>Ceba</strong> to Microsoft Copilot Studio, helped launch one of <strong>Australia's first AI chatbots</strong> at enterprise scale, and shipped <strong>CommBank's first Voicebot</strong> in under five months.
-                        </p>
-                        <div class="hero__ctas">
-                            <a href="#work" class="btn btn--primary">See the wins <span class="arrow">→</span></a>
-                            <a href="#contact" class="btn btn--ghost">Get in touch</a>
-                        </div>
-                        <div class="hero__numbers">
-                            <div><span class="n">09<em>+</em></span><span class="label">Years shipping</span></div>
-                            <div><span class="n">03</span><span class="label">Flagship AI launches</span></div>
-                            <div><span class="n">&lt;5<em> mo</em></span><span class="label">Voicebot to live</span></div>
-                            <div><span class="n">FY24<em>–</em>25</span><span class="label">CBA Best of the Best · Nominee</span></div>
-                            <div><span class="n"><em>1</em> team</span><span class="label">Customer at the centre</span></div>
-                        </div>
-                    </div>
-
-                    <aside class="hud reveal" aria-label="Player profile">
-                        <div class="hud__top">
-                            <span>PLAYER_01</span>
-                            <span class="live">ONLINE</span>
-                        </div>
-                        <div class="hud__name">Tarun Patnala</div>
-                        <div class="hud__role">Senior Software Engineer · Agentic AI</div>
-
-                        <div class="hud__stats">
-                            <div class="hud__stat">
-                                <span class="hud__stat-label">AI</span>
-                                <span class="hud__stat-bar"><i data-fill="96"></i></span>
-                                <span class="hud__stat-num">96</span>
-                            </div>
-                            <div class="hud__stat">
-                                <span class="hud__stat-label">VOX</span>
-                                <span class="hud__stat-bar"><i data-fill="88"></i></span>
-                                <span class="hud__stat-num">88</span>
-                            </div>
-                            <div class="hud__stat">
-                                <span class="hud__stat-label">QA</span>
-                                <span class="hud__stat-bar"><i data-fill="94"></i></span>
-                                <span class="hud__stat-num">94</span>
-                            </div>
-                            <div class="hud__stat">
-                                <span class="hud__stat-label">SHIP</span>
-                                <span class="hud__stat-bar"><i data-fill="99"></i></span>
-                                <span class="hud__stat-num">99</span>
-                            </div>
-                        </div>
-
-                        <div class="hud__meta">
-                            <div><span>Guild</span>Commonwealth Bank</div>
-                            <div><span>Zone</span>Sydney, AU</div>
-                            <div><span>Stack</span>Copilot Studio</div>
-                            <div><span>Crew</span>Customer-First</div>
-                        </div>
-                    </aside>
-                </div>
-            </div>
-
-            <!--==================== MARQUEE TAPE ====================-->
-            <div class="tape" aria-hidden="true">
-                <div class="tape__track">
-                    <span>CEBA · NUANCE <em>→</em> COPILOT STUDIO</span><span class="sep">◆</span>
-                    <span>FIRST AUSTRALIAN <em>AI CHATBOT</em></span><span class="sep">◆</span>
-                    <span>COMMBANK'S FIRST <em>VOICEBOT</em> · LIVE &lt;5 MONTHS</span><span class="sep">◆</span>
-                    <span>CEBA AGENTIC AI · <em>PRINCIPAL + CONNECTED</em></span><span class="sep">◆</span>
-                    <span>BEST OF THE BEST · <em>CBA FY24-25</em></span><span class="sep">◆</span>
-                    <!-- duplicate set for seamless loop -->
-                    <span>CEBA · NUANCE <em>→</em> COPILOT STUDIO</span><span class="sep">◆</span>
-                    <span>FIRST AUSTRALIAN <em>AI CHATBOT</em></span><span class="sep">◆</span>
-                    <span>COMMBANK'S FIRST <em>VOICEBOT</em> · LIVE &lt;5 MONTHS</span><span class="sep">◆</span>
-                    <span>CEBA AGENTIC AI · <em>PRINCIPAL + CONNECTED</em></span><span class="sep">◆</span>
-                    <span>BEST OF THE BEST · <em>CBA FY24-25</em></span><span class="sep">◆</span>
-                </div>
-            </div>
-        </section>
-
-        <!--==================== CREDO ====================-->
-        <section class="credo-section" aria-label="How we work">
-            <div class="container">
-                <aside class="credo reveal">
-                    <span class="credo__eyebrow">// Credo</span>
-                    <p class="credo__line">
-                        <strong>Customer at the centre.</strong> We build as a team and ship as a team. Every dialog turn, every guardrail, every release decision is measured against what is right for the customer.
-                    </p>
-                </aside>
-            </div>
-        </section>
-
-        <!--==================== QUEST LOG / WORK ====================-->
-        <section id="work" class="quests">
-            <div class="container">
-                <div class="quests__intro reveal">
-                    <div>
-                        <div class="eyebrow">// Flagship Quests <span class="muted">— last three years</span></div>
-                        <h2 class="section__title">Three years.<br><span class="stroke">One team.</span><br><em>Customer-first.</em></h2>
-                    </div>
-                    <p class="quests__lede">
-                        Four flagship launches, all shipped by the team into production at a Tier-1 bank with regulator-grade guardrails. No demos. Live customers. Real conversations.
-                    </p>
-                </div>
-
-                <!-- Quest 01 -->
-                <article class="quest reveal" data-tilt>
-                    <div class="quest__num">01<span class="small">Migration</span></div>
-                    <div class="quest__body">
-                        <h3>We migrated <em>Ceba</em> from Nuance to Microsoft Copilot Studio.</h3>
-                        <p>Our team re-platformed CBA's flagship customer-facing chatbot — hundreds of intents, dialog flows and live integrations — from Nuance Mix to Microsoft Copilot Studio. We cut over to production with <strong>zero customer-facing downtime</strong>, and shaped the testing, evaluation and release-on-rails patterns the team now reuses across CBA's conversational AI portfolio.</p>
-                        <div class="quest__tags">
-                            <span>Nuance Mix</span><span>Copilot Studio</span><span>Bot Framework</span><span>Azure</span><span>Regression Evals</span>
-                        </div>
-                    </div>
-                    <div class="quest__highlight">
-                        <span class="h-num">Millions</span>
-                        <span class="h-label">of customer conversations a month, re-platformed without downtime</span>
-                    </div>
-                </article>
-
-                <!-- Quest 02 -->
-                <article class="quest reveal" data-tilt>
-                    <div class="quest__num">02<span class="small">Launch</span></div>
-                    <div class="quest__body">
-                        <h3>We shipped <em>one of Australia's first AI chatbots</em> at enterprise scale.</h3>
-                        <p>I'm part of the team that built and deployed one of the first generative-AI chatbots launched at scale in Australian banking. We built conversational flows on top of Azure OpenAI with strict guardrails, grounding and PII handling — and the evaluation harnesses and human-in-the-loop processes that kept it safe to launch and keep improving post go-live, always with the customer experience as the north star.</p>
-                        <div class="quest__tags">
-                            <span>Azure OpenAI</span><span>RAG</span><span>Guardrails</span><span>HITL Eval</span><span>Responsible AI</span>
-                        </div>
-                    </div>
-                    <div class="quest__highlight">
-                        <span class="h-num">First</span>
-                        <span class="h-label">Australian enterprise-scale AI chatbot in production banking</span>
-                    </div>
-                </article>
-
-                <!-- Quest 03 -->
-                <article class="quest reveal" data-tilt>
-                    <div class="quest__num">03<span class="small">Voicebot</span></div>
-                    <div class="quest__body">
-                        <h3>We took CommBank's <em>first Voicebot</em> from idea to live in &lt; 5 months.</h3>
-                        <p>I'm part of the team that took Commonwealth Bank's first production Voicebot from blank-page idea to enterprise launch in under five months. We integrated speech, NLU and dialog with the Genesys contact-centre and CBA backends for live customer authentication and servicing — and shipped the voice-UX test strategy: dialog regression, ASR/TTS evals, call-flow drills and load testing prior to cut-over.</p>
-                        <div class="quest__tags">
-                            <span>Voicebot</span><span>Speech Services</span><span>Genesys</span><span>IVR</span><span>NLU</span>
-                        </div>
-                    </div>
-                    <div class="quest__highlight">
-                        <span class="h-num">&lt; 5 mo</span>
-                        <span class="h-label">end-to-end design → production launch</span>
-                    </div>
-                </article>
-
-                <!-- Quest 04 -->
-                <article class="quest reveal" data-tilt>
-                    <div class="quest__num">04<span class="small">Agentic</span></div>
-                    <div class="quest__body">
-                        <h3>We built <em>Ceba Agentic AI</em> on Copilot Studio.</h3>
-                        <p>Our team built Ceba's Agentic AI on Copilot Studio using a <strong>Principal + Connected Agents</strong> pattern — a central principal agent that delegates user intents to domain-specific connected agents. We worked together on the inter-agent contract (handoff, context passing, tool invocation, fall-backs, conversation ownership) and the observability layer that lets the team measure agent quality and ship safe iterations week over week.</p>
-                        <div class="quest__tags">
-                            <span>Agentic AI</span><span>Principal Agent</span><span>Connected Agents</span><span>Tool Use</span><span>Observability</span>
-                        </div>
-                    </div>
-                    <div class="quest__highlight">
-                        <span class="h-num">N agents</span>
-                        <span class="h-label">composed under one principal, ready for the next generation of Ceba</span>
-                    </div>
-                </article>
-            </div>
-        </section>
-
-        <!--==================== LOADOUT ====================-->
-        <section id="loadout" class="loadout">
-            <div class="container">
-                <div class="reveal">
-                    <div class="eyebrow">// Loadout</div>
-                    <h2 class="section__title">The stack I bring to a <em>fight</em>.</h2>
-                </div>
-
-                <div class="loadout__tabs reveal" role="tablist" id="loadoutTabs">
-                    <button class="loadout__tab is-active" data-filter="all">All</button>
-                    <button class="loadout__tab" data-filter="ai">AI &amp; Conv. AI</button>
-                    <button class="loadout__tab" data-filter="lang">Languages</button>
-                    <button class="loadout__tab" data-filter="plat">Platforms</button>
-                    <button class="loadout__tab" data-filter="qa">Delivery &amp; QA</button>
-                </div>
-
-                <div class="loadout__grid reveal-stagger" id="loadoutGrid">
-                    <!-- LinkedIn Top Skills first -->
-                    <div class="loadout__card" data-cat="ai">
-                        <div class="loadout__card-top"><span class="loadout__card-name">Chatbot Development ★</span><span class="loadout__card-lvl">LV 96</span></div>
-                        <div class="loadout__card-bar"><i data-fill="96"></i></div>
-                        <span class="loadout__card-cat">Top Skill · LinkedIn</span>
-                    </div>
-                    <div class="loadout__card" data-cat="ai">
-                        <div class="loadout__card-top"><span class="loadout__card-name">Voicebot ★</span><span class="loadout__card-lvl">LV 92</span></div>
-                        <div class="loadout__card-bar"><i data-fill="92"></i></div>
-                        <span class="loadout__card-cat">Top Skill · LinkedIn</span>
-                    </div>
-                    <div class="loadout__card" data-cat="lang">
-                        <div class="loadout__card-top"><span class="loadout__card-name">Python ★</span><span class="loadout__card-lvl">LV 92</span></div>
-                        <div class="loadout__card-bar"><i data-fill="92"></i></div>
-                        <span class="loadout__card-cat">Top Skill · LinkedIn</span>
-                    </div>
-                    <!-- AI / Conversational -->
-                    <div class="loadout__card" data-cat="ai">
-                        <div class="loadout__card-top"><span class="loadout__card-name">Microsoft Copilot Studio</span><span class="loadout__card-lvl">LV 96</span></div>
-                        <div class="loadout__card-bar"><i data-fill="96"></i></div>
-                        <span class="loadout__card-cat">Conversational AI</span>
-                    </div>
-                    <div class="loadout__card" data-cat="ai">
-                        <div class="loadout__card-top"><span class="loadout__card-name">Bot Framework / Composer</span><span class="loadout__card-lvl">LV 92</span></div>
-                        <div class="loadout__card-bar"><i data-fill="92"></i></div>
-                        <span class="loadout__card-cat">Conversational AI</span>
-                    </div>
-                    <div class="loadout__card" data-cat="ai">
-                        <div class="loadout__card-top"><span class="loadout__card-name">Nuance Mix</span><span class="loadout__card-lvl">LV 88</span></div>
-                        <div class="loadout__card-bar"><i data-fill="88"></i></div>
-                        <span class="loadout__card-cat">Conversational AI</span>
-                    </div>
-                    <div class="loadout__card" data-cat="ai">
-                        <div class="loadout__card-top"><span class="loadout__card-name">Azure OpenAI · GPT-4o</span><span class="loadout__card-lvl">LV 90</span></div>
-                        <div class="loadout__card-bar"><i data-fill="90"></i></div>
-                        <span class="loadout__card-cat">GenAI</span>
-                    </div>
-                    <div class="loadout__card" data-cat="ai">
-                        <div class="loadout__card-top"><span class="loadout__card-name">Agentic AI · Principal + Connected</span><span class="loadout__card-lvl">LV 92</span></div>
-                        <div class="loadout__card-bar"><i data-fill="92"></i></div>
-                        <span class="loadout__card-cat">GenAI</span>
-                    </div>
-                    <div class="loadout__card" data-cat="ai">
-                        <div class="loadout__card-top"><span class="loadout__card-name">LLM Evals &amp; Guardrails</span><span class="loadout__card-lvl">LV 90</span></div>
-                        <div class="loadout__card-bar"><i data-fill="90"></i></div>
-                        <span class="loadout__card-cat">GenAI</span>
-                    </div>
-                    <div class="loadout__card" data-cat="ai">
-                        <div class="loadout__card-top"><span class="loadout__card-name">Speech Services · ASR / TTS</span><span class="loadout__card-lvl">LV 86</span></div>
-                        <div class="loadout__card-bar"><i data-fill="86"></i></div>
-                        <span class="loadout__card-cat">Voice AI</span>
-                    </div>
-                    <div class="loadout__card" data-cat="ai">
-                        <div class="loadout__card-top"><span class="loadout__card-name">Conversational Design</span><span class="loadout__card-lvl">LV 95</span></div>
-                        <div class="loadout__card-bar"><i data-fill="95"></i></div>
-                        <span class="loadout__card-cat">Conversational AI</span>
-                    </div>
-                    <div class="loadout__card" data-cat="ai">
-                        <div class="loadout__card-top"><span class="loadout__card-name">Power Platform / Automate</span><span class="loadout__card-lvl">LV 82</span></div>
-                        <div class="loadout__card-bar"><i data-fill="82"></i></div>
-                        <span class="loadout__card-cat">Conversational AI</span>
-                    </div>
-                    <!-- Languages -->
-                    <div class="loadout__card" data-cat="lang">
-                        <div class="loadout__card-top"><span class="loadout__card-name">Hugging Face Agents</span><span class="loadout__card-lvl">LV 86</span></div>
-                        <div class="loadout__card-bar"><i data-fill="86"></i></div>
-                        <span class="loadout__card-cat">GenAI</span>
-                    </div>
-                    <div class="loadout__card" data-cat="lang">
-                        <div class="loadout__card-top"><span class="loadout__card-name">Java</span><span class="loadout__card-lvl">LV 80</span></div>
-                        <div class="loadout__card-bar"><i data-fill="80"></i></div>
-                        <span class="loadout__card-cat">Languages</span>
-                    </div>
-                    <div class="loadout__card" data-cat="lang">
-                        <div class="loadout__card-top"><span class="loadout__card-name">TypeScript / JS</span><span class="loadout__card-lvl">LV 78</span></div>
-                        <div class="loadout__card-bar"><i data-fill="78"></i></div>
-                        <span class="loadout__card-cat">Languages</span>
-                    </div>
-                    <div class="loadout__card" data-cat="lang">
-                        <div class="loadout__card-top"><span class="loadout__card-name">SQL · MS / MySQL</span><span class="loadout__card-lvl">LV 86</span></div>
-                        <div class="loadout__card-bar"><i data-fill="86"></i></div>
-                        <span class="loadout__card-cat">Data</span>
-                    </div>
-                    <!-- Platforms -->
-                    <div class="loadout__card" data-cat="plat">
-                        <div class="loadout__card-top"><span class="loadout__card-name">Genesys Contact Center</span><span class="loadout__card-lvl">LV 88</span></div>
-                        <div class="loadout__card-bar"><i data-fill="88"></i></div>
-                        <span class="loadout__card-cat">Platform</span>
-                    </div>
-                    <div class="loadout__card" data-cat="plat">
-                        <div class="loadout__card-top"><span class="loadout__card-name">MS Dynamics 365 CRM</span><span class="loadout__card-lvl">LV 90</span></div>
-                        <div class="loadout__card-bar"><i data-fill="90"></i></div>
-                        <span class="loadout__card-cat">Platform</span>
-                    </div>
-                    <div class="loadout__card" data-cat="plat">
-                        <div class="loadout__card-top"><span class="loadout__card-name">AWS · Cloud Practitioner</span><span class="loadout__card-lvl">LV 85</span></div>
-                        <div class="loadout__card-bar"><i data-fill="85"></i></div>
-                        <span class="loadout__card-cat">Cloud</span>
-                    </div>
-                    <div class="loadout__card" data-cat="plat">
-                        <div class="loadout__card-top"><span class="loadout__card-name">D365 Contact Center</span><span class="loadout__card-lvl">LV 80</span></div>
-                        <div class="loadout__card-bar"><i data-fill="80"></i></div>
-                        <span class="loadout__card-cat">Platform</span>
-                    </div>
-                    <!-- QA / Delivery -->
-                    <div class="loadout__card" data-cat="qa">
-                        <div class="loadout__card-top"><span class="loadout__card-name">Agile / Scrum</span><span class="loadout__card-lvl">LV 92</span></div>
-                        <div class="loadout__card-bar"><i data-fill="92"></i></div>
-                        <span class="loadout__card-cat">Delivery</span>
-                    </div>
-                    <div class="loadout__card" data-cat="qa">
-                        <div class="loadout__card-top"><span class="loadout__card-name">Playwright</span><span class="loadout__card-lvl">LV 80</span></div>
-                        <div class="loadout__card-bar"><i data-fill="80"></i></div>
-                        <span class="loadout__card-cat">Automation</span>
-                    </div>
-                    <div class="loadout__card" data-cat="qa">
-                        <div class="loadout__card-top"><span class="loadout__card-name">Selenium · BDD · Cucumber</span><span class="loadout__card-lvl">LV 92</span></div>
-                        <div class="loadout__card-bar"><i data-fill="92"></i></div>
-                        <span class="loadout__card-cat">Automation</span>
-                    </div>
-                    <div class="loadout__card" data-cat="qa">
-                        <div class="loadout__card-top"><span class="loadout__card-name">Test Planning &amp; Design</span><span class="loadout__card-lvl">LV 95</span></div>
-                        <div class="loadout__card-bar"><i data-fill="95"></i></div>
-                        <span class="loadout__card-cat">Delivery</span>
-                    </div>
-                    <div class="loadout__card" data-cat="qa">
-                        <div class="loadout__card-top"><span class="loadout__card-name">Jira · Jenkins · AWS DevOps</span><span class="loadout__card-lvl">LV 88</span></div>
-                        <div class="loadout__card-bar"><i data-fill="88"></i></div>
-                        <span class="loadout__card-cat">Delivery</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!--==================== CAMPAIGN ====================-->
-        <section id="campaign" class="campaign">
-            <div class="container">
-                <div class="reveal">
-                    <div class="eyebrow">// Campaign Log</div>
-                    <h2 class="section__title">The path so <em>far</em>.</h2>
-                </div>
-
-                <div class="campaign__list reveal">
-                    <div class="campaign__row">
-                        <span class="campaign__dot"></span>
-                        <div class="campaign__year">Dec 2025 — Present</div>
-                        <div class="campaign__body">
-                            <h4>Senior Software Engineer · Agentic AI</h4>
-                            <span class="org">Commonwealth Bank of Australia · Sydney</span>
-                            <p>Part of a heavily customer-centric team building Ceba — CBA's chatbot &amp; voicebot. Working with the team on Ceba Agentic AI on Copilot Studio (Principal + Connected agents) and ongoing chat &amp; voice experiences. CBA "Best of the Best" nominee — FY24-25.</p>
-                        </div>
-                    </div>
-
-                    <div class="campaign__row">
-                        <span class="campaign__dot"></span>
-                        <div class="campaign__year">Aug 2024 — Dec 2025</div>
-                        <div class="campaign__body">
-                            <h4>Assistant Consultant</h4>
-                            <span class="org">Tata Consultancy Services · Sydney</span>
-                            <p>On-site at CBA. Worked with the team on the Ceba migration from Nuance to Microsoft Copilot Studio, the launch of one of Australia's first AI chatbots, and CommBank's first Voicebot — live in under five months.</p>
-                        </div>
-                    </div>
-
-                    <div class="campaign__row">
-                        <span class="campaign__dot"></span>
-                        <div class="campaign__year">May 2021 — Aug 2024</div>
-                        <div class="campaign__body">
-                            <h4>IT Analyst</h4>
-                            <span class="org">Tata Consultancy Services · Bangalore, India</span>
-                            <p>Hybrid TypeScript + Playwright framework and BlazeMeter API regression suite for IVR / contact-centre platforms. Functional testing across Verint and softphone-driven IVR flows. Ramped onto the CBA program before moving to Sydney.</p>
-                        </div>
-                    </div>
-
-                    <div class="campaign__row">
-                        <span class="campaign__dot"></span>
-                        <div class="campaign__year">Dec 2020 — Apr 2021</div>
-                        <div class="campaign__body">
-                            <h4>Senior Quality Assurance Engineer</h4>
-                            <span class="org">cloudThing · Bangalore, India</span>
-                            <p>Selenium BDD automation, JMeter performance scripts, Power BI reporting over Azure DevOps. Nominated as "New Kid on the Block" for high-impact ramp-up.</p>
-                        </div>
-                    </div>
-
-                    <div class="campaign__row">
-                        <span class="campaign__dot"></span>
-                        <div class="campaign__year">Jul 2020 — Dec 2020</div>
-                        <div class="campaign__body">
-                            <h4>Module Lead</h4>
-                            <span class="org">Mindtree · Bengaluru, India</span>
-                            <p>Led an 8-person QA pod across an MS Dynamics 365 fund-migration program. Selenium + Cucumber BDD, release management, RCA discipline.</p>
-                        </div>
-                    </div>
-
-                    <div class="campaign__row">
-                        <span class="campaign__dot"></span>
-                        <div class="campaign__year">Feb 2018 — Jul 2020</div>
-                        <div class="campaign__body">
-                            <h4>Senior Software Engineer</h4>
-                            <span class="org">Mindtree · Bangalore, India</span>
-                            <p>Data-driven automation on Pivotal CRM, SSRS report testing, SOAP UI / web services automation on the Aaspire platform. Pillar Award winner; two consecutive years of "Outstanding Performer" recognition.</p>
-                        </div>
-                    </div>
-
-                    <div class="campaign__row">
-                        <span class="campaign__dot"></span>
-                        <div class="campaign__year">Jul 2016 — Feb 2018</div>
-                        <div class="campaign__body">
-                            <h4>Software Engineer</h4>
-                            <span class="org">Mindtree · Bangalore, India</span>
-                            <p>First role of the journey. Russell AMS program. Earned "Outstanding Performance &amp; Lasting Contribution" recognition.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!--==================== TROPHIES ====================-->
-        <section id="trophies" class="trophies">
-            <div class="container">
-                <div class="reveal">
-                    <div class="eyebrow">// Trophy Room</div>
-                    <h2 class="section__title">Recognised <em>work</em>.</h2>
-                </div>
-
-                <div class="trophies__grid reveal-stagger">
-                    <article class="trophy trophy--feature">
-                        <span class="trophy__badge">★ Featured</span>
-                        <h4>Best of the Best — Nominee</h4>
-                        <span class="org">Commonwealth Bank of Australia · FY24-25</span>
-                        <p>Nominated as <strong>Best of the Best</strong> by CBA in FY24-25 — one of the bank's most prestigious enterprise-level recognitions — for sustained contribution to the Ceba chatbot and Voicebot programs.</p>
-                    </article>
-
-                    <article class="trophy">
-                        <span class="trophy__badge">Go-Live</span>
-                        <h4>Ceba Copilot Studio Migration</h4>
-                        <span class="org">CBA · 2023 - 2024</span>
-                        <p>Team recognition for the seamless cut-over of Ceba from Nuance to Copilot Studio — zero customer-facing downtime.</p>
-                    </article>
-
-                    <article class="trophy">
-                        <span class="trophy__badge">Launch</span>
-                        <h4>First Australian AI ChatBot</h4>
-                        <span class="org">CBA · 2024</span>
-                        <p>Recognition for the team that built and deployed one of the first GenAI chatbots in Australian banking.</p>
-                    </article>
-
-                    <article class="trophy">
-                        <span class="trophy__badge">Speed</span>
-                        <h4>CBA First Voicebot · &lt; 5 months</h4>
-                        <span class="org">CBA · 2024</span>
-                        <p>Team recognition for shipping CommBank's first production Voicebot in an audacious sub-five-month delivery window.</p>
-                    </article>
-
-                    <article class="trophy">
-                        <span class="trophy__badge">Architecture</span>
-                        <h4>Ceba Agentic AI</h4>
-                        <span class="org">CBA · 2025</span>
-                        <p>Team recognition for building the Principal + Connected Agents implementation on Copilot Studio.</p>
-                    </article>
-
-                    <article class="trophy">
-                        <span class="trophy__badge">Excellence</span>
-                        <h4>Pillar Award</h4>
-                        <span class="org">Mindtree · 2018 - 2019</span>
-                        <p>For being a consistently outstanding performer two years in a row — one of Mindtree's most prestigious awards.</p>
-                    </article>
-
-                    <article class="trophy">
-                        <span class="trophy__badge">Excellence</span>
-                        <h4>Certificate of Excellence — Distinguished Contributor</h4>
-                        <span class="org">Mindtree · 2018 - 2019</span>
-                        <p>Awarded for delivery excellence across FY 2018-2019.</p>
-                    </article>
-
-                    <article class="trophy">
-                        <span class="trophy__badge">Excellence</span>
-                        <h4>Certificate of Excellence — Outstanding Performance</h4>
-                        <span class="org">Mindtree · 2017 - 2018</span>
-                        <p>Awarded for delivery excellence across FY 2017-2018.</p>
-                    </article>
-
-                    <article class="trophy">
-                        <span class="trophy__badge">Appreciation</span>
-                        <h4>Certificate of Appreciation 2020</h4>
-                        <span class="org">Mindtree · 2019 - 2020</span>
-                        <p>"True professionalism during times of crisis &amp; tough delivery deadlines — exceptional attention to detail and relentless determination to deliver quality."</p>
-                    </article>
-
-                    <article class="trophy">
-                        <span class="trophy__badge">Origins</span>
-                        <h4>Outstanding Performance &amp; Lasting Contribution</h4>
-                        <span class="org">Mindtree · 2016 - 2017</span>
-                        <p>For the hard work and impact on the Russell AMS program — the very first project of the journey.</p>
-                    </article>
-
-                    <article class="trophy">
-                        <span class="trophy__badge">Nominee</span>
-                        <h4>New Kid on the Block</h4>
-                        <span class="org">CloudThing · 2020 - 2021</span>
-                        <p>For joining and making significant impact from arrival.</p>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!--==================== CREDENTIALS ====================-->
-        <section id="credentials" class="creds">
-            <div class="container">
-                <div class="reveal">
-                    <div class="eyebrow">// Credentials</div>
-                    <h2 class="section__title">Certifications<em>.</em></h2>
-                </div>
-                <div class="creds__grid reveal-stagger">
-                    <a class="cred" href="https://www.linkedin.com/in/tarun-patnala-026b8a108/details/certifications/" target="_blank" rel="noopener">
-                        <div class="cred__icon"><i class="uil uil-robot"></i></div>
-                        <div>
-                            <div class="cred__name">AI Agents Fundamentals</div>
-                            <div class="cred__meta">Hugging Face · 2025</div>
-                        </div>
-                    </a>
-                    <a class="cred" href="https://huggingface.co/learn/agents-course" target="_blank" rel="noopener">
-                        <div class="cred__icon"><i class="uil uil-brain"></i></div>
-                        <div>
-                            <div class="cred__name">Hugging Face Agents Course</div>
-                            <div class="cred__meta">Hugging Face · 2025</div>
-                        </div>
-                    </a>
-                    <a class="cred" href="https://www.linkedin.com/in/tarun-patnala-026b8a108/details/certifications/" target="_blank" rel="noopener">
-                        <div class="cred__icon"><i class="uil uil-bookmark"></i></div>
-                        <div>
-                            <div class="cred__name">SI Associate</div>
-                            <div class="cred__meta">Credential · 2024</div>
-                        </div>
-                    </a>
-                    <a class="cred" href="#" onclick="return false;">
-                        <div class="cred__icon"><i class="uil uil-cog"></i></div>
-                        <div>
-                            <div class="cred__name">Automation Anywhere · Advanced RPA Professional</div>
-                            <div class="cred__meta">Automation Anywhere · 2018</div>
-                        </div>
-                    </a>
-                    <a class="cred" href="pdf/ISTQB_Score Report.pdf" download>
-                        <div class="cred__icon"><i class="uil uil-shield-check"></i></div>
-                        <div>
-                            <div class="cred__name">Certified Tester Foundation Level (CTFL)</div>
-                            <div class="cred__meta">ISTQB · 2021 · No expiry</div>
-                        </div>
-                    </a>
-                    <a class="cred" href="pdf/AWS Certified Cloud Practitioner certificate.pdf" download>
-                        <div class="cred__icon"><i class="uil uil-cloud"></i></div>
-                        <div>
-                            <div class="cred__name">AWS Cloud Practitioner</div>
-                            <div class="cred__meta">Amazon Web Services · 2021 — 2024</div>
-                        </div>
-                    </a>
-                    <a class="cred" href="https://www.hackerrank.com/certificates/76087cf6dfcf" target="_blank" rel="noopener">
-                        <div class="cred__icon"><i class="uil uil-database"></i></div>
-                        <div>
-                            <div class="cred__name">SQL — Advanced</div>
-                            <div class="cred__meta">HackerRank · 2022</div>
-                        </div>
-                    </a>
-                    <a class="cred" href="https://www.hackerrank.com/certificates/72e5d12a87e6" target="_blank" rel="noopener">
-                        <div class="cred__icon"><i class="uil uil-brackets-curly"></i></div>
-                        <div>
-                            <div class="cred__name">Python — Basic</div>
-                            <div class="cred__meta">HackerRank · 2022</div>
-                        </div>
-                    </a>
-                    <a class="cred" href="#" onclick="return false;">
-                        <div class="cred__icon"><i class="uil uil-mouse-alt"></i></div>
-                        <div>
-                            <div class="cred__name">Selenium Certification</div>
-                            <div class="cred__meta">Edureka · 2017</div>
-                        </div>
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!--==================== CONSOLE / CONTACT ====================-->
-        <section id="contact" class="contact">
-            <div class="container">
-                <div class="console reveal">
-                    <div class="eyebrow console__eyebrow">// Ready Player Two?</div>
-                    <h2>Let's build something <em>hard.</em></h2>
-                    <p class="hero__lede" style="margin-bottom: 2rem;">
-                        I'm always happy to chat about conversational and agentic AI, ambitious launch timelines, or a quick coffee in Sydney.
-                    </p>
-
-                    <div class="console__actions">
-                        <a href="mailto:tarunpatnala@gmail.com" class="console__email">
-                            <i class="uil uil-envelope-alt"></i> tarunpatnala@gmail.com
-                        </a>
-                        <a href="pdf/Tarun Resume.pdf" class="btn btn--primary" download>
-                            Download Resume <span class="arrow">↓</span>
-                        </a>
-                    </div>
-
-                    <div class="console__channels">
-                        <a href="tel:+61493332126" class="channel">
-                            <span class="channel__icon"><i class="uil uil-phone"></i></span>
-                            <div>
-                                <span class="channel__label">Call</span>
-                                <span class="channel__value">+61 493 332 126</span>
-                            </div>
-                        </a>
-                        <a href="https://api.whatsapp.com/send?phone=+61493332126" target="_blank" rel="noopener" class="channel">
-                            <span class="channel__icon"><i class="uil uil-whatsapp"></i></span>
-                            <div>
-                                <span class="channel__label">WhatsApp</span>
-                                <span class="channel__value">+61 493 332 126</span>
-                            </div>
-                        </a>
-                        <a href="https://www.linkedin.com/in/tarun-patnala-026b8a108/" target="_blank" rel="noopener" class="channel">
-                            <span class="channel__icon"><i class="uil uil-linkedin"></i></span>
-                            <div>
-                                <span class="channel__label">LinkedIn</span>
-                                <span class="channel__value">/in/tarun-patnala</span>
-                            </div>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!--==================== FOOTER ====================-->
-    <footer class="footer">
-        <div class="footer__copy">
-            &copy; <span id="year">2026</span> <strong>Tarun Patnala</strong> · Sydney, Australia · Senior Software Engineer · Commonwealth Bank of Australia
+      </nav>
+    </header>
+    <div class="wrap hero">
+      <div>
+        <h1>I build assistants customers can talk to</h1>
+        <p>Senior software engineer at Commonwealth Bank in Sydney, working on generative AI.</p>
+        <div class="actions">
+          <a class="button" href="mailto:tarunpatnala@gmail.com">Email me</a>
+          <a href="#work">See my work</a>
         </div>
-        <div class="footer__links">
-            <a href="https://github.com/TarunPatnala" target="_blank" rel="noopener" aria-label="GitHub"><i class="uil uil-github-alt"></i></a>
-            <a href="https://www.linkedin.com/in/tarun-patnala-026b8a108/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="uil uil-linkedin"></i></a>
-            <a href="https://www.hackerrank.com/tarunpatnala" target="_blank" rel="noopener" aria-label="HackerRank"><i class="uil uil-web-grid"></i></a>
-            <a href="mailto:tarunpatnala@gmail.com" aria-label="Email"><i class="uil uil-envelope-alt"></i></a>
-        </div>
-        <div class="footer__credit">GAME OVER? <span class="bracket">[</span> press start <span class="bracket">]</span></div>
-    </footer>
+      </div>
+      <div class="phone" id="phone" data-hairline="desk-phone" role="img" aria-label="Line drawing of a desk phone. Its keys press down under the pointer."></div>
+    </div>
+  </div>
 
-    <script src="js/main.js"></script>
+  <main>
+    <section id="work">
+      <div class="wrap">
+        <h2>AI for customer service, taken to production</h2>
+        <div class="lead-work">
+          <article class="first">
+            <h3>From a rule-based chatbot to a generative one</h3>
+            <p>At Commonwealth Bank I led the move from a rule-based chatbot to one orchestrated by large language models, from build through go-live.</p>
+            <p class="quiet">Azure OpenAI, AWS Bedrock, Python</p>
+          </article>
+          <div class="others">
+            <article>
+              <h3>Help for contact centre staff</h3>
+              <p>I led the build, testing and release of an Agent Assist agent that works inside the contact centre desktop.</p>
+            </article>
+            <article>
+              <h3>Proof that it works</h3>
+              <p>I automate model evaluations and guardrail tests, and lead load, rollback and fallback testing before release.</p>
+            </article>
+            <article>
+              <h3>CommBank’s first voicebot</h3>
+              <p>I was part of the team that took it from idea to launch in under five months.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ultimate-factory">
+      <div class="wrap project">
+        <div>
+          <h2>Ultimate Factory turns GitHub issues into tested pull requests</h2>
+          <p>My open-source project, published on npm. The rules are checked in code at every step, so the model isn’t trusted to follow them.</p>
+          <div class="links">
+            <a href="https://github.com/tarunpatnala/ultimate-factory">Source on GitHub</a>
+            <a href="https://www.npmjs.com/package/ultimate-factory">Package on npm</a>
+          </div>
+        </div>
+        <div>
+          <ol class="steps">
+            <li><strong>Triage</strong><span>An issue is checked and marked ready to build.</span></li>
+            <li><strong>Build</strong><span>An agent writes the change in a sandbox.</span></li>
+            <li><strong>Verify</strong><span>Tests run, then a separately configured model checks the result.</span></li>
+            <li><strong>Merge</strong><span>A person reviews the draft and makes every merge.</span></li>
+          </ol>
+          <div class="command"><code>npx ultimate-factory</code><button type="button" id="copy-command" aria-live="polite" hidden>Copy</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <h2>Ten years, from testing software to building it</h2>
+        <ol class="jobs">
+          <li><p class="when">Dec 2025 to now</p><div><h3>Senior Software Engineer <span>Commonwealth Bank, Sydney</span></h3><p>AI agents, agent-assist tools, and the evaluation and monitoring that keep them reliable.</p></div></li>
+          <li><p class="when">Aug 2024 to Dec 2025</p><div><h3>Assistant Consultant <span>Tata Consultancy Services, Sydney</span></h3><p>Managed a 12-member team handling system outages and case escalations. Owned functional, integration, regression and performance testing.</p></div></li>
+          <li><p class="when">May 2021 to Aug 2024</p><div><h3>IT Analyst <span>Tata Consultancy Services, Bangalore</span></h3><p>Test automation for phone and contact centre systems.</p></div></li>
+          <li><p class="when">Dec 2020 to Apr 2021</p><div><h3>Senior Engineer <span>CloudThing (now Kerv), Bangalore</span></h3><p>Selenium automation, performance scripts and reporting.</p></div></li>
+          <li><p class="when">Jul 2016 to Dec 2020</p><div><h3>Software Engineer to Module Lead <span>Mindtree, Bangalore</span></h3><p>Started in test automation and finished leading a module team.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="awards">
+      <div class="wrap">
+        <h2>Awards</h2>
+        <ul class="awards">
+          <li><h3>AI Trailblazer, Engineering Awards 2026</h3><p>Joint recipient, for putting AI to work for customers and teams.</p><p class="quiet">Commonwealth Bank, December 2026</p></li>
+          <li><h3>CSD Quarterly Success Award</h3><p>For pushing the boundaries of innovation.</p><p class="quiet">Commonwealth Bank, August 2026</p></li>
+          <li><h3>Annual Excellence Award</h3><p>Team award for customer service transformation.</p><p class="quiet">Commonwealth Bank, November 2025</p></li>
+          <li><h3>Best of the Best, national finalist</h3><p>For contributions to generative AI solutions.</p><p class="quiet">Commonwealth Bank, October 2025</p></li>
+          <li><h3>Star Performer</h3><p>For outstanding dedication, service and contribution.</p><p class="quiet">Tata Consultancy Services, March 2024</p></li>
+        </ul>
+        <details>
+          <summary>Earlier recognition, 2016 to 2021</summary>
+          <ul>
+            <li>New Kid on the Block nominee, CloudThing, 2020 to 2021</li>
+            <li>Certificate of Appreciation, Mindtree, 2019 to 2020</li>
+            <li>Pillar Award, Mindtree, 2018 to 2019</li>
+            <li>Certificate of Excellence, Distinguished Contributor, Mindtree, 2018 to 2019</li>
+            <li>Certificate of Excellence, Outstanding Performance, Mindtree, 2017 to 2018</li>
+            <li>Outstanding Performance and Lasting Contribution, Mindtree, 2016 to 2017</li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap skills">
+        <div>
+          <h2>What I work with</h2>
+          <dl>
+            <dt>AI</dt><dd>Azure OpenAI, AWS Bedrock, Azure AI Speech, Copilot Studio, RAG, MCP, model evaluation</dd>
+            <dt>Code</dt><dd>Python, Java, TypeScript, SQL, GitHub Actions</dd>
+            <dt>Testing</dt><dd>PyTest, Selenium, Playwright, Locust, JMeter</dd>
+            <dt>Platforms</dt><dd>Genesys, Dynamics 365, AWS, Azure</dd>
+          </dl>
+        </div>
+        <div>
+          <h2>Certifications</h2>
+          <ul class="certs">
+            <li><a href="https://huggingface.co/learn/agents-course">Hugging Face Agents Course</a>, 2025</li>
+            <li><a href="https://www.linkedin.com/in/tarun-patnala-026b8a108/details/certifications/">AI Agents Fundamentals</a>, Hugging Face, 2025</li>
+            <li><a href="https://www.linkedin.com/in/tarun-patnala-026b8a108/details/certifications/">SI Associate</a>, 2024</li>
+            <li><a href="https://www.hackerrank.com/certificates/76087cf6dfcf">SQL, Advanced</a>, HackerRank, 2022</li>
+            <li><a href="https://www.hackerrank.com/certificates/72e5d12a87e6">Python, Basic</a>, HackerRank, 2022</li>
+            <li><a href="pdf/ISTQB_Score%20Report.pdf">ISTQB Foundation Level</a>, 2021</li>
+            <li><a href="pdf/AWS%20Certified%20Cloud%20Practitioner%20certificate.pdf">AWS Cloud Practitioner</a>, 2021, expired 2024</li>
+            <li>Advanced RPA Professional, Automation Anywhere, 2018</li>
+            <li>Selenium, Edureka, 2017</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="contact" id="contact">
+    <div class="wrap">
+      <h2>Say hello</h2>
+      <a class="mail" href="mailto:tarunpatnala@gmail.com">tarunpatnala@gmail.com</a>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/tarun-patnala-026b8a108/">LinkedIn</a></li>
+        <li><a href="https://github.com/tarunpatnala">GitHub</a></li>
+        <li><a href="https://www.hackerrank.com/tarunpatnala">HackerRank</a></li>
+        <li><a href="https://api.whatsapp.com/send?phone=61493332126">WhatsApp</a></li>
+        <li><a href="tel:+61493332126">Call</a></li>
+      </ul>
+      <footer>Outside work I run Charvi Foundation, which provides weekly meals to orphans.</footer>
+    </div>
+  </div>
+
+  <script src="js/hairline.js" defer></script>
+  <script src="js/desk-phone.js" defer></script>
+  <script src="js/main.js" defer></script>
 </body>
-
 </html>
