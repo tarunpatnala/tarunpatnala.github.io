@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500&display=swap">
-  <link rel="stylesheet" href="css/styles.css?v=3">
+  <link rel="stylesheet" href="css/styles.css?v=4">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -116,6 +116,24 @@
             <li><strong>Merge</strong><span>A person reviews the draft and makes every merge.</span></li>
           </ol>
           <div class="command"><code>npx ultimate-factory</code><button type="button" id="copy-command" aria-live="polite" hidden>Copy</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="models">
+      <div class="wrap">
+        <h2>Two small models I trained on my laptop</h2>
+        <div class="others">
+          <article>
+            <h3>Turning questions into SQL</h3>
+            <p>I fine-tuned Qwen3-0.6B, a small open model, to write SQLite queries. Correct answers rose from 48% to 67% on 1,000 synthetic test questions.</p>
+            <div class="links"><a href="https://github.com/tarunpatnala/text-to-sql-lora">text-to-sql-lora on GitHub</a></div>
+          </article>
+          <article>
+            <h3>A GPT that writes children’s stories</h3>
+            <p>I wrote the tokenizer, the 12-million-parameter model and the training loop in Python and PyTorch. Its grammar is good, but its plots drift after a few sentences.</p>
+            <div class="links"><a href="https://github.com/tarunpatnala/tiny-gpt">tiny-gpt on GitHub</a></div>
+          </article>
         </div>
       </div>
     </section>

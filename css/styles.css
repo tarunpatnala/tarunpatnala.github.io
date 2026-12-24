@@ -78,13 +78,13 @@ section > .wrap > h2 { margin-bottom: var(--spacing-8); }
 .lead-work { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--spacing-12); }
 .lead-work .first { padding: var(--spacing-8); border-radius: var(--radius); background: var(--color-raised); }
 .first h3 { font-size: clamp(1.5rem, 2.6vw, 2rem); line-height: 1.2; letter-spacing: -0.015em; }
-.lead-work p { margin-top: var(--spacing-3); }
+.lead-work p, .others p { margin-top: var(--spacing-3); }
 .lead-work .first p:not(.quiet) { font-size: var(--text-lead); line-height: 1.55; }
 .others { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--spacing-8) var(--spacing-12); }
 
 .project { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: var(--spacing-12); align-items: start; }
 .project h2 { margin-bottom: var(--spacing-4); }
-.project .links { display: flex; flex-wrap: wrap; gap: var(--spacing-2) var(--spacing-6); margin-top: var(--spacing-6); }
+.links { display: flex; flex-wrap: wrap; gap: var(--spacing-2) var(--spacing-6); margin-top: var(--spacing-6); }
 .steps li { display: grid; grid-template-columns: 9rem minmax(0, 1fr); gap: var(--spacing-4); padding-block: var(--spacing-4); border-top: 1px solid var(--color-rule); }
 .steps li:last-child { border-bottom: 1px solid var(--color-rule); }
 .steps strong { font-weight: 500; }
