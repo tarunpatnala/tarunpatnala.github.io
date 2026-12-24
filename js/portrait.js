@@ -30,7 +30,7 @@
   ink.textAlign = "center";
   ink.textBaseline = "middle";
   for (let level = 1; level <= LEVELS; level++) {
-    ink.fillStyle = `rgba(250, 252, 255, ${level / LEVELS})`;
+    ink.fillStyle = `rgba(238, 238, 238, ${level / LEVELS})`;
     for (let n = 0; n < NAME.length; n++) {
       ink.save();
       ink.beginPath();
