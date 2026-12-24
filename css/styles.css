@@ -75,12 +75,12 @@ a:hover { text-decoration-thickness: 2px; }
 section { padding-block: var(--spacing-section) 0; }
 section > .wrap > h2 { margin-bottom: var(--spacing-8); }
 
-.lead-work { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: var(--spacing-12); }
+.lead-work { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--spacing-12); }
 .lead-work .first { padding: var(--spacing-8); border-radius: var(--radius); background: var(--color-raised); }
 .first h3 { font-size: clamp(1.5rem, 2.6vw, 2rem); line-height: 1.2; letter-spacing: -0.015em; }
 .lead-work p { margin-top: var(--spacing-3); }
 .lead-work .first p:not(.quiet) { font-size: var(--text-lead); line-height: 1.55; }
-.others { display: grid; align-content: space-between; gap: var(--spacing-8); }
+.others { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--spacing-8) var(--spacing-12); }
 
 .project { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: var(--spacing-12); align-items: start; }
 .project h2 { margin-bottom: var(--spacing-4); }
@@ -119,7 +119,7 @@ details li { padding-bottom: var(--spacing-3); }
 .contact footer { margin-top: var(--spacing-16); font-size: var(--text-small); color: var(--color-on-blue-2); }
 
 @media (max-width: 52rem) {
-  .hero, .lead-work, .project, .skills, .awards { grid-template-columns: minmax(0, 1fr); }
+  .hero, .others, .project, .skills, .awards { grid-template-columns: minmax(0, 1fr); }
   .hero { padding-block: var(--spacing-6) var(--spacing-12); }
   .phone { width: min(100%, 26rem); }
   .lead-work .first, .awards li:first-child { padding: var(--spacing-6); }
