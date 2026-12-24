@@ -1,4 +1,4 @@
-/* Hallmark · v2.0.0 · redesign: full · genre: modern-minimal · theme: custom · idea: "a desk phone you can press, for someone who builds what answers it" · vibe: "calm, exact, a little warm" · paper: light cool blue-white · display: Onest · accent: blue with a brass key · hero: text left, line-drawn phone right */
+/* Hallmark · v2.0.0 · redesign: full · genre: modern-minimal · theme: custom · idea: "a portrait typed out in his own name" · vibe: "calm, exact, a little warm" · paper: light cool blue-white · display: Onest · accent: blue with a brass key · hero: text left, letter portrait right */
 :root {
   --color-paper: oklch(98.5% 0.004 255);
   --color-raised: oklch(95.5% 0.014 255);
@@ -6,8 +6,6 @@
   --color-ink-2: oklch(44% 0.035 260);
   --color-rule: oklch(88% 0.016 258);
   --color-blue: oklch(35% 0.135 262);
-  --color-blue-line: oklch(74% 0.085 258);
-  --color-blue-mid: oklch(61% 0.105 260);
   --color-blue-low: oklch(48% 0.125 261);
   --color-on-blue: oklch(97.5% 0.01 255);
   --color-on-blue-2: oklch(87% 0.04 256);
@@ -62,7 +60,8 @@ a:hover { text-decoration-thickness: 2px; }
 .nav ul { display: flex; gap: var(--spacing-6); font-size: var(--text-small); color: var(--color-on-blue-2); }
 .name { font-weight: 500; }
 
-.hero { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); align-items: center; gap: var(--spacing-8); padding-block: var(--spacing-8) var(--spacing-16); }
+.hero { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); align-items: center; gap: var(--spacing-8); padding-block: var(--spacing-8) 0; }
+.hero > div { padding-bottom: var(--spacing-16); }
 .hero h1 { font-size: var(--text-h1); line-height: 1.04; letter-spacing: -0.035em; }
 .hero p { margin-top: var(--spacing-6); max-width: 34ch; font-size: var(--text-lead); line-height: 1.5; color: var(--color-on-blue-2); }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--spacing-3) var(--spacing-6); margin-top: var(--spacing-8); }
@@ -70,7 +69,7 @@ a:hover { text-decoration-thickness: 2px; }
 .button:hover { background: var(--color-brass-hover); text-decoration: none; }
 .button:active { transform: scale(0.98); }
 .actions a:not(.button) { display: inline-flex; align-items: center; min-height: 3rem; }
-.phone { min-width: 0; aspect-ratio: 5 / 4; --hairline-plate: var(--color-blue); --hairline-hi: var(--color-brass); --hairline-edge: var(--color-blue-line); --hairline-mid: var(--color-blue-mid); --hairline-lo: var(--color-blue-low); --hairline-stroke: 1.4; }
+.portrait { display: block; width: 100%; height: auto; align-self: end; }
 
 section { padding-block: var(--spacing-section) 0; }
 section > .wrap > h2 { margin-bottom: var(--spacing-8); }
@@ -120,8 +119,9 @@ details li { padding-bottom: var(--spacing-3); }
 
 @media (max-width: 52rem) {
   .hero, .others, .project, .skills, .awards { grid-template-columns: minmax(0, 1fr); }
-  .hero { padding-block: var(--spacing-6) var(--spacing-12); }
-  .phone { width: min(100%, 26rem); }
+  .hero { padding-block: var(--spacing-6) 0; }
+  .hero > div { padding-bottom: 0; }
+  .portrait { width: min(100%, 26rem); margin-inline: auto; }
   .lead-work .first, .awards li:first-child { padding: var(--spacing-6); }
   .jobs > li, .steps li { grid-template-columns: minmax(0, 1fr); gap: var(--spacing-1); }
   .nav ul { gap: var(--spacing-4); }
