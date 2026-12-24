@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500&display=swap">
-  <link rel="stylesheet" href="css/styles.css?v=6">
+  <link rel="stylesheet" href="css/styles.css?v=7">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -65,7 +65,10 @@
           <a href="#work">See my work</a>
         </div>
       </div>
-      <img class="portrait" src="img/tarun-letters.webp" width="1280" height="1195" alt="Portrait of Tarun Patnala, smiling in a hoodie, drawn with the letters of his first name." fetchpriority="high">
+      <div class="portrait">
+        <img src="img/tarun-letters.webp?v=2" width="1200" height="1188" alt="Portrait of Tarun Patnala, smiling in a hoodie, drawn with the letters of his first name." fetchpriority="high">
+        <button class="motion" type="button" aria-label="Pause animation" hidden>Pause</button>
+      </div>
     </div>
   </div>
 
@@ -228,6 +231,7 @@
     </div>
   </div>
 
+  <script src="js/portrait.js?v=1" defer></script>
   <script src="js/main.js?v=2" defer></script>
 </body>
 </html>

@@ -62,7 +62,7 @@ a:hover { text-decoration-thickness: 2px; }
 .name { font-weight: 500; }
 
 .hero { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); align-items: center; gap: var(--spacing-8); padding-block: var(--spacing-8) 0; }
-.hero > div { padding-bottom: var(--spacing-16); }
+.hero > div:first-child { padding-bottom: var(--spacing-16); }
 .hero h1 { font-size: var(--text-h1); line-height: 1.04; letter-spacing: -0.035em; }
 .hero p { margin-top: var(--spacing-6); max-width: 34ch; font-size: var(--text-lead); line-height: 1.5; color: var(--color-on-blue-2); }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--spacing-3) var(--spacing-6); margin-top: var(--spacing-8); }
@@ -70,7 +70,12 @@ a:hover { text-decoration-thickness: 2px; }
 .button:hover { background: var(--color-brass-hover); text-decoration: none; }
 .button:active { transform: scale(0.98); }
 .actions a:not(.button) { display: inline-flex; align-items: center; min-height: 3rem; }
-.portrait { display: block; width: 100%; height: auto; align-self: end; }
+.portrait { position: relative; align-self: end; }
+.portrait img, .portrait canvas { display: block; width: 100%; height: auto; }
+.portrait canvas { position: absolute; inset: 0; }
+.portrait.drawn img { opacity: 0; }
+.motion { position: absolute; z-index: 1; right: 0; bottom: var(--spacing-2); min-height: 2.75rem; padding-inline: var(--spacing-3); border: 0; border-radius: 0.25rem; background: var(--color-blue); color: var(--color-on-blue-2); font: 400 var(--text-small)/1 var(--font-body); cursor: pointer; }
+.motion:hover { color: var(--color-on-blue); text-decoration: underline; text-underline-offset: 0.2em; }
 
 section { padding-block: var(--spacing-section) 0; }
 section > .wrap > h2 { margin-bottom: var(--spacing-8); }
@@ -121,7 +126,7 @@ details li { padding-bottom: var(--spacing-3); }
 @media (max-width: 52rem) {
   .hero, .others, .project, .skills, .awards { grid-template-columns: minmax(0, 1fr); }
   .hero { padding-block: var(--spacing-6) 0; }
-  .hero > div { padding-bottom: 0; }
+  .hero > div:first-child { padding-bottom: 0; }
   .portrait { width: min(100%, 26rem); margin-inline: auto; }
   .lead-work .first, .awards li:first-child { padding: var(--spacing-6); }
   .jobs > li, .steps li { grid-template-columns: minmax(0, 1fr); gap: var(--spacing-1); }
