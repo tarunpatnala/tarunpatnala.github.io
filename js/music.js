@@ -1,4 +1,4 @@
-// Background music, an original piece in raga Pahadi. Nothing downloads or plays until the button is pressed.
+// Background music, soft tabla beats in Keherwa. Nothing downloads or plays until the button is pressed.
 (() => {
   const button = document.querySelector(".music");
   if (!button || !document.createElement("audio").canPlayType("audio/mpeg")) return;
@@ -22,7 +22,7 @@
     wanted = !wanted;
     show(wanted ? "Pause music" : "Play music");
     if (!wanted) { track.pause(); return; }
-    if (!track.src) track.src = "audio/pahadi.mp3?v=1";
+    if (!track.src) track.src = "audio/beats.mp3?v=1";
     play();
   });
   // The music belongs to the page, so it stops while the visitor is in another tab
