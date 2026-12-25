@@ -61,6 +61,13 @@ a:hover { text-decoration-thickness: 2px; }
 .nav a:hover { text-decoration: underline; }
 .nav ul { display: flex; gap: var(--spacing-6); font-size: var(--text-small); color: var(--color-on-dark-2); }
 .name { font-weight: 500; }
+.music { display: inline-flex; align-items: center; justify-content: flex-end; gap: var(--spacing-2); min-width: 7.25rem; white-space: nowrap; min-height: 2.75rem; padding: 0; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; }
+.music[hidden] { display: none; }
+.music:hover { color: var(--color-on-dark); text-decoration: underline; text-underline-offset: 0.2em; }
+.music.playing { color: var(--color-on-dark); }
+.music svg { flex: none; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round; }
+.music .bars, .music.playing .note { display: none; }
+.music.playing .bars { display: inline; }
 
 .hero { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); align-items: center; gap: var(--spacing-8); padding-block: var(--spacing-8) 0; }
 .hero > div:first-child { padding-bottom: var(--spacing-16); }
@@ -122,6 +129,7 @@ details li { padding-bottom: var(--spacing-3); }
 .contact .mail { display: inline-block; font-size: clamp(1.375rem, 5vw, 3.25rem); font-weight: 500; line-height: 1.3; letter-spacing: -0.025em; overflow-wrap: anywhere; }
 .contact ul { display: flex; flex-wrap: wrap; gap: var(--spacing-1) var(--spacing-8); margin-top: var(--spacing-6); }
 .contact ul a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+.visitors { margin-top: var(--spacing-6); font-size: var(--text-small); color: var(--color-on-dark-2); }
 /* Same letter size as the portrait. Narrow screens keep the height and crop towards the highest peak */
 .mountains { position: relative; margin-top: var(--spacing-8); height: clamp(14rem, 24.6vw, 34rem); }
 .mountains img, .mountains canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; object-position: 85% 100%; }
@@ -143,6 +151,10 @@ details li { padding-bottom: var(--spacing-3); }
   .bar { top: -3rem; }
   .bar:has(.name:focus-visible) { top: 0; }
   .nav { flex-direction: column; align-items: flex-start; padding-block: var(--spacing-1); gap: 0; }
+  .nav nav { width: 100%; }
+  .nav ul { justify-content: space-between; gap: var(--spacing-2); }
+  .music { justify-content: center; min-width: 2rem; }
+  .music span { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
