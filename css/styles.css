@@ -123,7 +123,8 @@ details li { padding-bottom: var(--spacing-3); }
 .skills h2 { margin-bottom: var(--spacing-6); }
 .skills dt { font-weight: 500; }
 .skills dd { margin-bottom: var(--spacing-4); color: var(--color-ink-2); }
-.certs li { padding-bottom: var(--spacing-3); }
+.certs li { padding-bottom: var(--spacing-4); }
+.certs .quiet { font-size: var(--text-small); }
 .certs .badge { position: relative; display: flex; align-items: center; gap: var(--spacing-4); padding-bottom: var(--spacing-4); }
 .certs .badge img { flex: none; }
 .certs .badge a::after { content: ""; position: absolute; inset: 0; }
@@ -149,13 +150,13 @@ details li { padding-bottom: var(--spacing-3); }
   .nav ul { gap: var(--spacing-4); }
 }
 /* Narrow phones: the name scrolls away and only the row of links stays, so the bar doesn't eat the screen */
-@media (max-width: 30rem) {
+@media (max-width: 32rem) {
   html { scroll-padding-top: 1rem; }
   .bar { top: -3rem; }
   .bar:has(.name:focus-visible) { top: 0; }
   .nav { flex-direction: column; align-items: flex-start; padding-block: var(--spacing-1); gap: 0; }
   .nav nav { width: 100%; }
-  .nav ul { justify-content: space-between; gap: var(--spacing-2); }
+  .nav ul { justify-content: space-between; gap: var(--spacing-1); font-size: clamp(0.8125rem, 4vw, var(--text-small)); }
   .music { justify-content: center; min-width: 2rem; }
   .music span { display: none; }
 }
